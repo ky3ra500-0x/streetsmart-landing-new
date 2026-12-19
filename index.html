@@ -1,0 +1,707 @@
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cascadia+Code:ital,wght@0,200..700;1,200..700&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Elms+Sans:ital,wght@0,100..900;1,100..900&family=Funnel+Display:wght@300..800&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="global.css" />
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <nav>
+      <a class="nav-logo" href="index.html">
+        <img src="/assets/img/Logo_StreetSmart.png" alt="StreetSmart" />
+      </a>
+      <div class="nav-items">
+        <ul class="nav-list">
+          <li><a class="text-link" href="#how-it-works">How it Works</a></li>
+          <li><a class="text-link" href="#what-we-offer">What we offer</a></li>
+          <li><a class="text-link" href="team.html">Team</a></li>
+          <li class="has-dropdown">
+            <button class="btn-dropdown">
+              Resource
+              <img
+                src="/assets/img/StreetSmart_Keyboard_Arrow_Down.svg"
+                alt=""
+              />
+            </button>
+
+            <ul class="dropdown">
+              <li><a class="text-link" href="#">Dehli Report</a></li>
+              <li>
+                <a
+                  class="text-link"
+                  href="https://www.youtube.com/@studiodivercity"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Films</a
+                >
+              </li>
+            </ul>
+          </li>
+        </ul>
+        <div class="nav-actions">
+          <button
+            class="btn-secondary"
+            onclick="
+              window.open(
+                'https://app.livestreetsmart.com/',
+                '_blank',
+                'noopener,noreferrer',
+              )
+            "
+          >
+            Try the app
+          </button>
+          <button
+            class="btn-primary"
+            onclick="
+              window.open(
+                'https://calendly.com/reena-studiodivercity/30-min-consultation-with-reena',
+                '_blank',
+                'noopener,noreferrer',
+              )
+            "
+          >
+            Schedule a call
+          </button>
+        </div>
+      </div>
+      <div class="hamburger">☰</div>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-content">
+        <h1 class="hero-title">
+          Streets are for people, but we mostly measure traffic.
+        </h1>
+        <p class="hero-subtitle">
+          <strong>StreetSmart measures the human experience of streets</strong>,
+          so cities and communities know where streets fail people and where to
+          act first.
+        </p>
+        <div class="hero-actions">
+          <button
+            class="btn-primary"
+            onclick="
+              window.open(
+                'https://calendly.com/reena-studiodivercity/30-min-consultation-with-reena',
+                '_blank',
+                'noopener,noreferrer',
+              )
+            "
+          >
+            Schedule a call
+          </button>
+          <button
+            class="btn-secondary"
+            onclick="
+              window.open(
+                'https://app.livestreetsmart.com/',
+                '_blank',
+                'noopener,noreferrer',
+              )
+            "
+          >
+            Try the app
+          </button>
+        </div>
+      </div>
+      <div class="hero-media">
+        <iframe
+          class="video"
+          src="https://www.youtube.com/embed/Q3YS2YpZII0?si=ydXoylfKCaSnr2iX"
+          title="YouTube video player"
+          frameborder="0"
+          allow="
+            accelerometer;
+            autoplay;
+            clipboard-write;
+            encrypted-media;
+            gyroscope;
+            picture-in-picture;
+            web-share;
+          "
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+        ></iframe>
+      </div>
+    </section>
+    <section class="why-it-matters">
+      <div class="why-it-matters-media">
+        <figure class="venn">
+          <img src="/assets/img/StreetSmart_Venn_Diagram.png" alt="" />
+          <figcaption>Richer evidence for better decisions</figcaption>
+        </figure>
+      </div>
+      <div class="why-it-matters-content">
+        <h2>
+          Cities spend billions on streets. Few measure how they feel to use.
+        </h2>
+        <p>
+          Cities are redesigning streets for heat, flooding, and safety. But the
+          data behind those decisions rarely shows how streets feel to the
+          people using them: whether it’s safe to cross, whether a child can
+          walk alone, whether there’s shade while you wait.
+        </p>
+        <p>
+          People know when something is wrong with their street, but they don’t
+          always have the words for it. StreetSmart helps them see what their
+          street is built for and imagine what it could be. Their experience
+          becomes evidence that cities can use to decide where to start.
+        </p>
+      </div>
+      <div class="why-it-matters-cta">
+        <button
+          class="btn-secondary"
+          onclick="
+            document
+              .getElementById('what-we-offer')
+              .scrollIntoView({ behavior: 'smooth' })
+          "
+        >
+          What we offer
+        </button>
+      </div>
+    </section>
+    <section class="how-it-works">
+      <div class="how-it-works-content" id="how-it-works">
+        <h2>How it works</h2>
+        <p>
+          StreetSmart gives you what traffic counts can’t: how your streets are
+          experienced by the people who use them.
+        </p>
+        <div class="how-it-works-cta">
+          <button class="btn-primary">Download the one pager</button>
+          <a class="text-link" href="#"
+            >Learn how analysis works
+            <img
+              src="/assets/img/StreetSmart_Icon_Arrow_Forward_Green.svg"
+              alt=""
+            />
+          </a>
+        </div>
+      </div>
+      <ol class="steps">
+        <li class="step">
+          <div class="step-subtitle">
+            <img
+              class="step-icon"
+              src="/assets/img/StreetSmart_Icon_One.svg"
+              alt=""
+            />
+            <p>People document their streets</p>
+          </div>
+          <div class="phone">
+            <img
+              src="/assets/img/Silver_iPhone_How_It_Works_Step_1.png"
+              alt=""
+            />
+          </div>
+          <p>
+            People upload photos of their streets and get a people-centered
+            analysis of what their street prioritises.
+          </p>
+        </li>
+        <li class="step">
+          <div class="step-subtitle">
+            <img
+              class="step-icon"
+              src="/assets/img/StreetSmart_Icon_Two.svg"
+              alt=""
+            />
+            <p>They share how it feels</p>
+          </div>
+          <div class="phone">
+            <img
+              src="/assets/img/Silver_iPhone_How_It_Works_Step_2.png"
+              alt=""
+            />
+          </div>
+          <p>
+            Short questions capture whether people feel safe, comfortable, and
+            able to get around.
+          </p>
+        </li>
+        <li class="step">
+          <div class="step-subtitle">
+            <img
+              class="step-icon"
+              src="/assets/img/StreetSmart_Icon_Three.svg"
+              alt=""
+            />
+            <p>You get evidence to act on.</p>
+          </div>
+          <div class="phone">
+            <img
+              src="/assets/img/StreetSmart_Screenshot_Admin_Dashboard.png"
+              alt=""
+            />
+          </div>
+          <p>
+            Every response is mapped and scored for ease of movement, comfort,
+            and safety, so you can see where to focus first.
+          </p>
+        </li>
+      </ol>
+    </section>
+    <section class="what-we-offer" id="what-we-offer">
+      <h2>What we offer</h2>
+      <p>
+        Try the app for free, run a community audit yourselves, or have us run
+        with you
+      </p>
+      <div class="offer-card-container">
+        <div class="offer-card">
+          <div class="offer-card-content">
+            <div class="offer-icon">
+              <img
+                src="/assets/img/StreetSmart_Icon_Camera.svg"
+                alt="StreetSmart Camera Icon"
+              />
+            </div>
+            <p class="offer-card-badge">FREE | INSTANT</p>
+            <h3 class="offer-card-title">Street Audits</h3>
+            <p>
+              <strong
+                >For anyone curious about how streets work for people</strong
+              >
+            </p>
+            <p>
+              Upload a photo of any street, anywhere, as often as you like, and
+              get instant insignts into what it's built for. Share how it feels
+              to be there, and we'll send a summary straight your.
+            </p>
+          </div>
+          <button
+            class="btn-primary"
+            onclick="
+              window.open(
+                'https://app.livestreetsmart.com/',
+                '_blank',
+                'noopener,noreferrer',
+              )
+            "
+          >
+            Try the app
+            <img
+              src="/assets/img/StreetSmart_Icon_Arrow_Forward_White.svg"
+              alt=""
+            />
+          </button>
+        </div>
+        <div class="offer-card offer-card-peach">
+          <div class="offer-card-content">
+            <div class="offer-icon">
+              <img
+                src="/assets/img/StreetSmart_Icon_Users.svg"
+                alt="StreetSmart Camera Icon"
+              />
+            </div>
+            <p class="offer-card-badge">LOW COST</p>
+            <h3 class="offer-card-title">Community audits</h3>
+            <p>
+              <strong
+                >For NGOs, universities and community organisations</strong
+              >
+            </p>
+            <p>
+              Run the audit yourselves with the app and our facilitation guide.
+              You receive the data and a report to support advocacy, research
+              and action.
+            </p>
+          </div>
+          <button class="btn-primary">
+            Start a community audit
+            <img
+              src="/assets/img/StreetSmart_Icon_Arrow_Forward_White.svg"
+              alt=""
+            />
+          </button>
+        </div>
+        <div class="offer-card offer-card-dark-green">
+          <div class="offer-card-content">
+            <div class="offer-icon">
+              <img
+                src="/assets/img/StreetSmart_Icon_Frame.svg"
+                alt="StreetSmart Camera Icon"
+              />
+            </div>
+            <p class="offer-card-badge">PRICE ON REQUEST</p>
+            <h3 class="offer-card-title">Facilitated audits</h3>
+            <p>
+              <strong
+                >For cities, public agencies, place managers, BIDs, planning
+                firms and businesses with a stake in public space</strong
+              >
+            </p>
+            <p class="offer-card-text">
+              We design and run the audit with you, from the walk to the
+              debrief. You receive the full data, a report and recommendations
+              to guide investment, redesign and evaluation.
+            </p>
+          </div>
+          <div class="offer-card-footer">
+            <button class="btn-primary">
+              Plan an audit
+              <img
+                src="/assets/img/StreetSmart_Icon_Arrow_Forward_Green.svg"
+                alt=""
+              />
+            </button>
+            <a
+              class="text-link book-call"
+              target="_blank"
+              rel="noopener noreferrer"
+              href="https://calendly.com/reena-studiodivercity/30-min-consultation-with-reena"
+              >Book a call</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="case-study">
+      <h2>What we found in Dehli</h2>
+      <div class="case-study-container">
+        <div class="case-study-media">
+          <img
+            class="report-cover-img"
+            src="/assets/img/StreetSmart_Dehli_Report_Cover.jpeg"
+            alt="Cover of the StreetSmart Dehli report"
+          />
+        </div>
+        <div class="case-study-content">
+          <p class="case-study-stats">
+            32 participants <br />
+            5.3km audited
+          </p>
+          <p>
+            Delhi NCR, November 2025 <br />In Partnership with Raahgiri
+            Foundation
+          </p>
+          <div class="key-findings-content">
+            <p>Key findings:</p>
+            <ul>
+              <li>
+                <strong
+                  >Participants were five times more positive about the
+                  people-centred redesign</strong
+                >
+                than about the same road as it is today.
+              </li>
+              <li>
+                Tree canopy had the biggest effect on comfort, even next to busy
+                roads.
+              </li>
+              <li>
+                Junctions had the most accessibility, movement, and safety
+                problems
+              </li>
+            </ul>
+          </div>
+          <button class="btn-secondary">Read the Dehli Report</button>
+        </div>
+      </div>
+    </section>
+    <section class="featured">
+      <h2>Recognised by</h2>
+      <div class="logo-grid">
+        <div>
+          <img src="/assets/img/Logo_Climatebase.png" alt="Climatebase Logo" />
+        </div>
+        <div>
+          <img
+            src="/assets/img/Logo_Women_Mobilize_Women.png"
+            alt="Women Mobilize Women Logo"
+          />
+        </div>
+        <div>
+          <img src="/assets/img/Logo_CitiesForum.png" alt="Cities Forum Logo" />
+        </div>
+        <div><img src="/assets/img/Logo_Polis.png" alt="Polis Logo" /></div>
+        <div>
+          <img
+            src="/assets/img/Logo_The_Future_Design_Of_Streets_Conference.png"
+            alt=""
+          />
+        </div>
+        <div>
+          <img src="/assets/img/Logo_CitiObs.png" alt="CitiObs Logo" />
+        </div>
+      </div>
+    </section>
+    <section class="testimonials">
+      <h2>Heard on the street</h2>
+      <div class="carousel">
+        <div class="left-arrow" aria-label="Previous testimonial">
+          <img src="/assets/img/StreetSmart_Icon_Left_Arrow.svg" alt="" />
+        </div>
+        <div class="carousel-viewport">
+          <div class="carousel-track">
+            <figure class="testimonial">
+              <div class="testimonial-img">
+                <img
+                  class="image"
+                  src="/assets/img/Headshot_Peter_Norton.png"
+                  alt=""
+                />
+              </div>
+              <blockquote class="testimonial-quote">
+                <p>
+                  “Studying the history of streets, traffic and people in the US
+                  over the last 130 years taught me that data don’t drive, data
+                  never drive, data can’t drive, and data are no substitute for
+                  experience. “Data are no substitute for experience” have been
+                  recurring themes in my talks and publications since 2017. I am
+                  proud to be in common cause with you and the StreetSmart team.
+                  Thank you for the vital work you do.”
+                </p>
+                <figcaption>
+                  Peter Norton, University of Virginia
+                  <strong>[Testimonial 1]</strong>
+                </figcaption>
+              </blockquote>
+            </figure>
+            <figure class="testimonial">
+              <div class="testimonial-img">
+                <img
+                  class="image"
+                  src="/assets/img/Headshot_Peter_Norton.png"
+                  alt=""
+                />
+              </div>
+              <blockquote class="testimonial-quote">
+                <p>
+                  “Studying the history of streets, traffic and people in the US
+                  over the last 130 years taught me that data don’t drive, data
+                  never drive, data can’t drive, and data are no substitute for
+                  experience. “Data are no substitute for experience” have been
+                  recurring themes in my talks and publications since 2017. I am
+                  proud to be in common cause with you and the StreetSmart team.
+                  Thank you for the vital work you do.”
+                </p>
+                <figcaption>
+                  Peter Norton, University of Virginia
+                  <strong>[Testimonial 2]</strong>
+                </figcaption>
+              </blockquote>
+            </figure>
+            <figure class="testimonial">
+              <div class="testimonial-img">
+                <img
+                  class="image"
+                  src="/assets/img/Headshot_Peter_Norton.png"
+                  alt=""
+                />
+              </div>
+              <blockquote class="testimonial-quote">
+                <p>
+                  “Studying the history of streets, traffic and people in the US
+                  over the last 130 years taught me that data don’t drive, data
+                  never drive, data can’t drive, and data are no substitute for
+                  experience. “Data are no substitute for experience” have been
+                  recurring themes in my talks and publications since 2017. I am
+                  proud to be in common cause with you and the StreetSmart team.
+                  Thank you for the vital work you do.”
+                </p>
+                <figcaption>
+                  Peter Norton, University of Virginia
+                  <strong>[Testimonial 3]</strong>
+                </figcaption>
+              </blockquote>
+            </figure>
+          </div>
+        </div>
+        <div class="right-arrow" aria-label="Next testimonial">
+          <img src="/assets/img/StreetSmart_Icon_Right_Arrow.svg" alt="" />
+        </div>
+      </div>
+    </section>
+
+    <!-- <section class="news">
+      <h2>News</h2>
+      <div class="news-img"></div>
+    </section> -->
+    <section class="call-to-action">
+      <h2>Your street is waiting</h2>
+      <div class="btn-call-to-action">
+        <button
+          class="btn-secondary"
+          onclick="
+            window.open(
+              'https://calendly.com/reena-studiodivercity/30-min-consultation-with-reena',
+              '_blank',
+              'noopener,noreferrer',
+            )
+          "
+        >
+          Schedule a call
+        </button>
+        <button class="btn-primary">Download the one pager</button>
+      </div>
+      <a
+        class="text-link"
+        href="https://app.livestreetsmart.com/"
+        target="_blank"
+        rel="noopener noreferrer"
+        >or try the app</a
+      >
+    </section>
+    <footer>
+      <div class="footer-main">
+        <div class="footer-cta">
+          <img
+            class="footer-logo"
+            src="/assets/img/Logo_StreetSmart.png"
+            alt="StreetSmart"
+          />
+          <button
+            class="btn-primary"
+            onclick="
+              window.open(
+                'https://calendly.com/reena-studiodivercity/30-min-consultation-with-reena',
+                '_blank',
+                'noopener,noreferrer',
+              )
+            "
+          >
+            Schedule a call
+          </button>
+          <a
+            class="text-link try-streetsmart"
+            href="https://app.livestreetsmart.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Try StreetSmart</a
+          >
+        </div>
+
+        <div class="footer-menus">
+          <div class="footer-menu">
+            <div class="menu-heading">Menu</div>
+            <div class="menu-items">
+              <a class="text-link" href="team.html#why-streetsmart">About</a>
+              <a class="text-link" href="#what-we-offer">What we offer</a>
+              <a class="text-link" href="#how-it-works">How it works</a>
+              <a class="text-link" href="">Dehli report</a>
+            </div>
+          </div>
+          <div class="footer-menu">
+            <div class="menu-heading">Resources</div>
+            <div class="menu-items">
+              <a class="text-link">How analysis works</a>
+              <a
+                class="text-link"
+                href="https://www.youtube.com/@studiodivercity"
+                target="_blank"
+                rel="noopener noreferrer"
+                >StreetSmart films</a
+              >
+              <a class="text-link">Articles</a>
+              <a class="text-link">StreetSmart brochure</a>
+              <a class="text-link">FAQ</a>
+            </div>
+          </div>
+          <div class="footer-menu">
+            <div class="menu-heading">Contact</div>
+            <div class="menu-items">
+              <div>hello@livestreetsmart.com</div>
+              <a
+                class="text-link"
+                href="https://www.linkedin.com/company/livestreetsmart/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >LinkedIn</a
+              >
+              <a class="text-link">Join a walkshop</a>
+              <a class="text-link">Work with us</a>
+              <a class="text-link">For speaking engagements</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-legal">
+        <div>&copy 2026 StreetSmart All Rights Reserved.</div>
+        <div>
+          Original StreetSmart content including mythbusters, dig deeper tests
+          and liveability frameworks was developed by Reena Mahajan with
+          contributions from StreetSmart team. Please credit Please credit
+          StreetSmart when sharing, quoting and discussing these materials.
+          <br />View AI & Privacy Policy
+        </div>
+      </div>
+    </footer>
+  </body>
+  <script src="main.js"></script>
+  <script>
+    const track = document.querySelector(".carousel-track");
+    const slides = track.children;
+    const total = slides.length;
+    let currentIndex = 0;
+
+    function goTo(index) {
+      // wrap around: -1 becomes last, total becomes 0
+      currentIndex = (index + total) % total;
+      track.style.transform = `translateX(-${currentIndex * 100}%)`;
+    }
+
+    document.querySelector(".left-arrow").addEventListener("click", () => {
+      goTo(currentIndex - 1);
+      restartTimer();
+    });
+    document.querySelector(".right-arrow").addEventListener("click", () => {
+      goTo(currentIndex + 1);
+      restartTimer();
+    });
+
+    // autoplay
+    let timer = setInterval(() => goTo(currentIndex + 1), 6000);
+
+    function restartTimer() {
+      clearInterval(timer);
+      timer = setInterval(() => goTo(currentIndex + 1), 6000);
+    }
+
+    // // ------------------------------------------------ //
+
+    // const dropdownLi = document.querySelector(".has-dropdown");
+
+    // dropdownLi.querySelector(".btn-dropdown").addEventListener("click", (e) => {
+    //   e.preventDefault(); // stops the #resources anchor jumping, if you want that
+    //   e.stopPropagation(); // so the outside-click handler below doesn't fire
+    //   dropdownLi.classList.toggle("open");
+    // });
+
+    // document.addEventListener("click", (e) => {
+    //   if (!dropdownLi.contains(e.target)) {
+    //     dropdownLi.classList.remove("open");
+    //   }
+    // });
+
+    // // ----------------------------------------------------- //
+
+    // const hamburger = document.querySelector(".hamburger");
+    // const navItems = document.querySelector(".nav-items");
+
+    // hamburger.addEventListener("click", () => {
+    //   const isOpen = navItems.classList.toggle("active");
+    //   hamburger.textContent = isOpen ? "✕" : "☰";
+    //   document.body.classList.toggle("menu-open", isOpen);
+    // });
+
+    // // close when a menu link is tapped
+    // document.querySelectorAll(".nav-list a").forEach((link) => {
+    //   link.addEventListener("click", () => {
+    //     navItems.classList.remove("active");
+    //     hamburger.textContent = "☰";
+    //     document.body.classList.remove("menu-open");
+    //   });
+    // });
+  </script>
+</html>

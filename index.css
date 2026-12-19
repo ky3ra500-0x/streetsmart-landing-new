@@ -1,0 +1,486 @@
+/* =============================================
+   BLOCKS: Hero
+   ============================================= */
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  gap: 32px;
+  color: #00482e;
+  background-color: var(--color-bg-soft);
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  flex: 1; /* takes whatever is left */
+}
+
+.hero-title {
+  font-size: 48px;
+}
+
+.hero-subtitle {
+  font-size: 32px;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.hero-media {
+  flex: 1;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.video {
+  aspect-ratio: 16 / 9;
+}
+
+/* ----- Block: Why it matters ----- */
+
+.why-it-matters {
+  background-color: var(--color-bg-green);
+  color: white;
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* two columns: diagram | content */
+  column-gap: 20px;
+  row-gap: 40px;
+}
+
+.why-it-matters-media {
+  max-width: 540px;
+  max-height: 406px;
+  grid-column: 1;
+}
+
+.venn {
+  max-width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+}
+
+.why-it-matters-content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.why-it-matters-content,
+.why-it-matters-cta {
+  grid-column: 2; /* right column, stacked */
+}
+
+/* ----- Block: How It Works ----- */
+
+.how-it-works {
+  color: var(--color-text-green);
+  background-color: var(--color-bg-tint);
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+.how-it-works-content {
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+}
+
+.how-it-works-cta {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.how-it-works-content .text-link {
+  font-weight: 600;
+  color: #016143;
+  padding: 5px;
+}
+
+.steps {
+  display: flex;
+  gap: 33px;
+  list-style: none;
+  padding: 0;
+}
+
+.step {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  align-items: center;
+}
+
+.step p {
+  text-align: center;
+}
+
+.step-icon {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+}
+
+.step-subtitle {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 5px;
+}
+
+.step-subtitle p {
+  font-size: 24px;
+  text-align: left;
+}
+
+.phone {
+  max-width: 190px;
+  max-height: 400px;
+}
+
+/* ----- Block: What We Offer ----- */
+
+.what-we-offer {
+  color: #00482e;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.offer-card-container {
+  display: flex;
+  gap: 60px;
+  justify-content: center;
+}
+
+.offer-card {
+  padding: 36px;
+  background-color: var(--color-mint);
+  border-radius: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  max-width: 384px;
+  height: 644px;
+}
+
+.offer-card-peach {
+  background-color: rgba(244, 174, 144, 0.33);
+}
+
+.offer-card-dark-green {
+  background-color: #025538;
+  color: white;
+}
+
+.offer-card-dark-green .btn-primary {
+  background-color: var(--color-mint);
+  color: #016143;
+}
+
+.offer-card-dark-green .offer-card-title {
+  color: #ffffff;
+}
+
+.offer-card-dark-green .offer-card-text {
+  color: var(--color-bg-tint);
+}
+
+.offer-card-content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  font-size: 18px;
+}
+
+.offer-card-badge {
+  font-size: 16px;
+}
+
+.offer-card-title {
+  font-size: 32px;
+  color: #003a29;
+}
+
+.offer-icon {
+  width: 40px;
+  height: 40px;
+}
+
+.offer-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.book-call {
+  color: var(--color-mint);
+}
+
+/* ----- Block: Case Study ----- */
+
+.case-study {
+  background-color: var(--color-bg-green);
+  color: var(--color-bg-tint);
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.case-study-container {
+  display: flex;
+  justify-content: space-between;
+}
+
+.case-study-media {
+  max-width: 674px;
+  max-height: 413px;
+  border-radius: 36px;
+  overflow: hidden;
+}
+
+.report-cover-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.case-study-content {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  width: 40%;
+}
+
+.case-study-stats {
+  font-size: 32px;
+}
+
+.key-findings-content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.key-findings-content ul {
+  padding-left: 32px;
+}
+
+.key-findings-content p {
+  font-size: 24px;
+  font-weight: 500;
+}
+
+/* ----- Block: Featured ----- */
+
+.featured {
+  background-color: #ffffff;
+  color: var(--color-text-green);
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  align-items: center;
+}
+
+.logo-grid {
+  display: flex;
+  gap: 48px;
+  align-items: center;
+}
+
+.logo-grid div {
+  max-height: 198px;
+  max-width: 198px;
+  overflow: hidden;
+}
+
+/* ----- Block: Testimonials ----- */
+
+.testimonials {
+  color: var(--color-text-green);
+  background-color: var(--color-bg-tint);
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  align-items: center;
+}
+
+.carousel {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.right-arrow,
+.left-arrow {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.carousel-viewport {
+  overflow: hidden; /* hides the other slides */
+  flex: 1; /* fills space between arrows */
+}
+
+.carousel-track {
+  display: flex;
+  transition: transform 0.5s ease-in-out; /* the actual "slide" */
+  will-change: transform;
+}
+
+.testimonial {
+  flex: 0 0 100%; /* each slide exactly fills the viewport */
+  justify-content: center;
+  display: flex;
+  gap: var(--gap-md);
+  width: 915px;
+  margin: 0 auto; /* centers content inside each slide */
+}
+
+.testimonial-img {
+  width: 183px;
+  height: 183px;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.testimonial-quote {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 640px;
+}
+
+/* ----- Block: News ----- */
+
+.news {
+  color: var(--color-text-green);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+}
+
+.news-img {
+  max-width: 1440px;
+  width: 100%;
+  max-height: 442px;
+}
+
+/* =============================================
+   MEDIA QUERIES
+   ============================================= */
+
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+  }
+
+  /* hero children promoted to flex level so they can be re-ordered */
+  .hero-content,
+  .hero-media {
+    display: contents;
+  }
+
+  .hero-title {
+    order: 1;
+  }
+
+  .hero-subtitle {
+    order: 2;
+  }
+
+  .video {
+    order: 3;
+  }
+
+  .hero-actions {
+    order: 4;
+  }
+
+  .why-it-matters {
+    grid-template-columns: 1fr; /* one column */
+  }
+
+  .why-it-matters-media,
+  .why-it-matters-content,
+  .why-it-matters-cta {
+    grid-column: auto;
+  }
+
+  .why-it-matters-content {
+    order: 1;
+  }
+
+  .why-it-matters-media {
+    order: 2;
+  }
+
+  .why-it-matters-cta {
+    order: 3;
+  }
+
+  .how-it-works {
+    flex-direction: column;
+  }
+
+  .steps {
+    flex-direction: column;
+  }
+
+  .how-it-works-cta {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .offer-card-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .offer-card {
+    max-width: 100%;
+    height: fit-content;
+    gap: 20px;
+  }
+
+  .case-study-container {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .case-study-content {
+    width: 100%;
+  }
+
+  .logo-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 48px;
+    justify-items: center; /* logos centered inside their cells */
+    width: min(100%, 450px);
+    margin-inline: auto; /* the grid container itself centered */
+  }
+
+  .logo-grid img {
+    max-width: 100%;
+    height: auto;
+  }
+}

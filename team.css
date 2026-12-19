@@ -1,0 +1,158 @@
+/* =============================================
+   BLOCKS: Why StreetSmart
+   ============================================= */
+
+.why-streetsmart {
+  background-color: var(--color-bg-soft);
+  color: #003a29;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.why-streetsmart-content {
+  display: flex;
+  justify-content: space-between;
+  padding-right: 80px;
+}
+
+.why-i-built-streetsmart {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  max-width: 768px;
+}
+
+.founder-card {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  gap: 15px;
+}
+
+.founder-photo {
+  width: 270px;
+  height: 270px;
+  border-radius: 50%;
+  max-width: 100%; /* never overflows on very narrow phones */
+  overflow: hidden;
+}
+
+/* =============================================
+   BLOCKS: Team Sections
+   ============================================= */
+
+/* shared by all team sections */
+.core-team,
+.advisors,
+.past-team-members,
+.contributors-and-supporters {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  align-items: center;
+}
+
+.core-team {
+  color: white;
+  background-color: var(--color-bg-green);
+}
+
+.advisors,
+.past-team-members,
+.contributors-and-supporters {
+  color: #003a29;
+}
+
+/* ----- Block: Team Grid ----- */
+
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  row-gap: 24px;
+  column-gap: 12px;
+}
+
+.grid > * {
+  box-sizing: border-box;
+  padding: 16px;
+}
+
+/* column-ish sizing via wrapper widths */
+
+/* core team + past team: 150px image + 2x16px padding */
+.core-team .grid > *,
+.past-team-members .grid > * {
+  width: 182px;
+}
+
+/* advisors: 200px image + 2x16px padding */
+.advisors .grid > * {
+  width: 232px;
+}
+
+/* contributors: text only, size to taste */
+.contributors-and-supporters .grid > * {
+  width: 220px;
+}
+
+/* ----- Block: Profile Card ----- */
+
+.profile {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.profile-img[data-size="sm"] {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background-color: var(--color-bg-soft);
+}
+
+.profile-img[data-size="lg"] {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  border: 1px solid #003a29;
+}
+
+.profile-desc {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 16px;
+  font-weight: 300;
+}
+
+.profile-name {
+  font-weight: 500;
+}
+
+/* ----- Block: Contributor ----- */
+
+.contributor {
+  display: flex;
+  flex-direction: column;
+  font-size: 16px;
+  align-items: center;
+}
+
+.contributor-name {
+  font-weight: 500;
+}
+
+/* =============================================
+   MEDIA QUERIES
+   ============================================= */
+
+@media (max-width: 768px) {
+  .why-streetsmart-content {
+    flex-direction: column-reverse; /* photo on top on mobile, story below */
+    align-items: center;
+    padding-right: 0;
+    gap: 40px;
+  }
+}
