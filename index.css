@@ -80,6 +80,10 @@
   grid-column: 2; /* right column, stacked */
 }
 
+.why-it-matters-heading {
+  font-weight: 400;
+}
+
 /* ----- Block: How It Works ----- */
 
 .how-it-works {
@@ -145,8 +149,15 @@
 }
 
 .phone {
-  max-width: 190px;
-  max-height: 400px;
+  height: 400px; 
+  display: flex; 
+  justify-content: center;
+}
+
+.phone img {
+  height: 400px; 
+  width: auto; 
+  max-width: none; 
 }
 
 /* ----- Block: What We Offer ----- */
