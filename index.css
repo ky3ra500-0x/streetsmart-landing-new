@@ -384,7 +384,7 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center top; 
+  object-position: center top;
 }
 
 .testimonial-quote {
@@ -494,6 +494,23 @@
 
   .case-study-content {
     width: 100%;
+  }
+
+  .testimonial {
+    flex-direction: column;
+    gap: 24px;
+    padding: 16px;
+  }
+
+  .testimonial-img {
+    width: 120px;
+    height: 120px;
+  }
+
+  .testimonial-quote {
+    max-width: 100%;
+    text-align: center;
+    align-items: center;
   }
 
   .logo-grid {
